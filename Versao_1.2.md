@@ -1,0 +1,2 @@
+## Essa é a [versão 1.2](https://github.com/RafilxTenfen/GerenciaConfiguracao75GCF/tree/versao_1.2).
+Contendo as antigas funcionalidades de Fatorial, tabuada e bhaskara, além de adicionada a função de Pitágoras.
