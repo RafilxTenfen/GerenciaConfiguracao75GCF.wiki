@@ -1,1 +1,1 @@
-Welcome to the GerenciaConfiguracao75GCF wiki!
+## Exercício de Presença do dia 12/10/2018.
